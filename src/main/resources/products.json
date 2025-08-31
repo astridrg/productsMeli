@@ -1,0 +1,121 @@
+[
+{
+    "id": "1",
+    "name": "Celular Samsung Galaxy A54 5G 128GB 8GB RAM Awesome Violet",
+    "cost": 300000.00,
+    "coin": "ARS",
+    "category": "Celulares y Smartphones",
+    "condition": "Nuevo",
+    "urlImagen": [
+      "https://http2.mlstatic.com/D_646270-MLA70908867451_082023-F.webp",
+      "https://http2.mlstatic.com/D_866504-MLA70908867452_082023-F.webp"
+    ],
+    "stock": 15,
+    "description": "El Samsung Galaxy A54 es un smartphone con características increíbles, una cámara de alta resolución, y un diseño elegante. Ideal para el uso diario y para quienes buscan un rendimiento óptimo."
+},
+
+    {
+        "id": "2",
+        "name": "Celular Samsung Galaxy A54 5G 128GB 8GB RAM Awesome Violet",
+        "cost": 300000.00,
+        "coin": "ARS",
+        "category": "Celulares y Smartphones",
+        "condition": "Nuevo",
+        "urlImagen": [
+            "https://http2.mlstatic.com/D_646270-MLA70908867451_082023-F.webp",
+            "https://http2.mlstatic.com/D_866504-MLA70908867452_082023-F.webp"
+        ],
+        "stock": 15,
+        "description": "El Samsung Galaxy A54 es un smartphone con características increíbles, una cámara de alta resolución, y un diseño elegante. Ideal para el uso diario y para quienes buscan un rendimiento óptimo."
+    },
+
+    {
+        "id": "3",
+        "name": "Celular Samsung Galaxy A54 5G 128GB 8GB RAM Awesome Violet",
+        "cost": 300000.00,
+        "coin": "ARS",
+        "category": "Celulares y Smartphones",
+        "condition": "Nuevo",
+        "urlImagen": [
+            "https://http2.mlstatic.com/D_646270-MLA70908867451_082023-F.webp",
+            "https://http2.mlstatic.com/D_866504-MLA70908867452_082023-F.webp"
+        ],
+        "stock": 15,
+        "description": "El Samsung Galaxy A54 es un smartphone con características increíbles, una cámara de alta resolución, y un diseño elegante. Ideal para el uso diario y para quienes buscan un rendimiento óptimo."
+    },
+
+    {
+        "id": "4",
+        "name": "Celular Samsung Galaxy A54 5G 128GB 8GB RAM Awesome Violet",
+        "cost": 300000.00,
+        "coin": "ARS",
+        "category": "Celulares y Smartphones",
+        "condition": "Nuevo",
+        "urlImagen": [
+            "https://http2.mlstatic.com/D_646270-MLA70908867451_082023-F.webp",
+            "https://http2.mlstatic.com/D_866504-MLA70908867452_082023-F.webp"
+        ],
+        "stock": 15,
+        "description": "El Samsung Galaxy A54 es un smartphone con características increíbles, una cámara de alta resolución, y un diseño elegante. Ideal para el uso diario y para quienes buscan un rendimiento óptimo."
+    },
+
+    {
+        "id": "5",
+        "name": "Celular Samsung Galaxy A54 5G 128GB 8GB RAM Awesome Violet",
+        "cost": 300000.00,
+        "coin": "ARS",
+        "category": "Celulares y Smartphones",
+        "condition": "Nuevo",
+        "urlImagen": [
+            "https://http2.mlstatic.com/D_646270-MLA70908867451_082023-F.webp",
+            "https://http2.mlstatic.com/D_866504-MLA70908867452_082023-F.webp"
+        ],
+        "stock": 15,
+        "description": "El Samsung Galaxy A54 es un smartphone con características increíbles, una cámara de alta resolución, y un diseño elegante. Ideal para el uso diario y para quienes buscan un rendimiento óptimo."
+    },
+
+    {
+        "id": "6",
+        "name": "Celular Samsung Galaxy A54 5G 128GB 8GB RAM Awesome Violet",
+        "cost": 300000.00,
+        "coin": "ARS",
+        "category": "Celulares y Smartphones",
+        "condition": "Nuevo",
+        "urlImagen": [
+            "https://http2.mlstatic.com/D_646270-MLA70908867451_082023-F.webp",
+            "https://http2.mlstatic.com/D_866504-MLA70908867452_082023-F.webp"
+        ],
+        "stock": 15,
+        "description": "El Samsung Galaxy A54 es un smartphone con características increíbles, una cámara de alta resolución, y un diseño elegante. Ideal para el uso diario y para quienes buscan un rendimiento óptimo."
+    },
+
+    {
+        "id": "7",
+        "name": "Celular Samsung Galaxy A54 5G 128GB 8GB RAM Awesome Violet",
+        "cost": 300000.00,
+        "coin": "ARS",
+        "category": "Celulares y Smartphones",
+        "condition": "Nuevo",
+        "urlImagen": [
+            "https://http2.mlstatic.com/D_646270-MLA70908867451_082023-F.webp",
+            "https://http2.mlstatic.com/D_866504-MLA70908867452_082023-F.webp"
+        ],
+        "stock": 15,
+        "description": "El Samsung Galaxy A54 es un smartphone con características increíbles, una cámara de alta resolución, y un diseño elegante. Ideal para el uso diario y para quienes buscan un rendimiento óptimo."
+    },
+
+    {
+        "id": "8",
+        "name": "Celular Samsung Galaxy A54 5G 128GB 8GB RAM Awesome Violet",
+        "cost": 300000.00,
+        "coin": "ARS",
+        "category": "Celulares y Smartphones",
+        "condition": "Nuevo",
+        "urlImagen": [
+            "https://http2.mlstatic.com/D_646270-MLA70908867451_082023-F.webp",
+            "https://http2.mlstatic.com/D_866504-MLA70908867452_082023-F.webp"
+        ],
+        "stock": 15,
+        "description": "El Samsung Galaxy A54 es un smartphone con características increíbles, una cámara de alta resolución, y un diseño elegante. Ideal para el uso diario y para quienes buscan un rendimiento óptimo."
+    }
+]
